@@ -3,10 +3,18 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-  <meta name="description" content="Anmol Kumar Gorain — AI / GenAI Application Developer. Building applied AI and automation systems, from voice assistants to adaptive learning platforms."/>
+  <meta name="description" content="Anmol Kumar Gorain — AI / GenAI Application Developer. CSE undergraduate at BIT Sindri building applied AI and automation systems — from voice assistants to adaptive learning platforms. Skilled in prompt engineering, agentic AI workflows, and full-stack deployment."/>
   <title>Anmol Kumar Gorain | AI / GenAI Application Developer</title>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Anmol Kumar Gorain — AI / GenAI Application Developer"/>
+  <meta property="og:description" content="CSE undergraduate at BIT Sindri building applied AI systems — voice assistants, adaptive learning platforms, and automation tools. Open to AI / GenAI internships."/>
+  <meta property="og:image" content="assets/anmol.jpg"/>
+  <meta property="og:url" content="https://anmol-06.github.io/"/>
+
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"/>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" type="image/svg+xml"/>
+  <link rel="icon" href="https://github.com/Anmol-06.png" type="image/png"/>
 
   <style>
     /* ══════════════════════════════════════════
@@ -421,15 +429,181 @@
       box-shadow: 0 4px 12px rgba(56,189,248,0.08);
     }
 
-    /* ══ STUB SECTIONS (Phase 3) ══ */
-    .stub-section {
-      min-height: 200px;
-      display: flex; align-items: center; justify-content: center;
+    /* ══ CERTIFICATION CARDS ══ */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px; margin-bottom: 36px;
+    }
+    .cert-card {
+      background: var(--surf); border: 1px solid var(--border);
+      border-radius: 14px; padding: 24px;
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      transition: all .35s var(--ease);
+      position: relative; overflow: hidden;
+    }
+    .cert-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(400px circle at var(--card-mx,50%) var(--card-my,50%), rgba(56,189,248,0.06), transparent 50%);
+      opacity: 0; transition: opacity .35s; pointer-events: none;
+    }
+    .cert-card:hover::before { opacity: 1; }
+    .cert-card:hover {
+      border-color: var(--border-h); background: var(--surf-h);
+      transform: translateY(-4px); box-shadow: var(--glow);
+    }
+    .cert-card-header {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 10px; margin-bottom: 8px;
+    }
+    .cert-card h4 {
+      font-family: var(--heading); font-size: .9rem; font-weight: 700;
+      line-height: 1.4;
+    }
+    .cert-card .cert-issuer {
+      font-size: .8rem; color: var(--muted); margin-bottom: 10px;
+    }
+    .cert-status {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-family: var(--mono); font-size: .68rem; padding: 3px 10px;
+      border-radius: 20px; white-space: nowrap; flex-shrink: 0;
+    }
+    .cert-status.completed {
+      color: var(--primary); border: 1px solid rgba(56,189,248,0.25);
+      background: rgba(56,189,248,0.06);
+    }
+    .cert-status.completed::before {
+      content: ''; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--primary);
+    }
+    .cert-status.in-progress {
+      color: var(--accent); border: 1px solid rgba(245,158,11,0.25);
+      background: rgba(245,158,11,0.06);
+    }
+    .cert-status.in-progress::before {
+      content: ''; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent); animation: blink 2s ease-in-out infinite;
+    }
+    [data-theme="light"] .cert-status.completed {
+      border-color: rgba(2,132,199,0.3); background: rgba(2,132,199,0.06);
+    }
+    [data-theme="light"] .cert-status.in-progress {
+      border-color: rgba(217,119,6,0.3); background: rgba(217,119,6,0.06);
+    }
+
+    /* Recognition sub-row */
+    .recognition-label {
+      font-family: var(--mono); font-size: .72rem; color: var(--muted);
+      letter-spacing: .08em; text-transform: uppercase; margin-bottom: 12px;
+      opacity: .6;
+    }
+    .recognition-row {
+      display: flex; flex-wrap: wrap; gap: 12px;
+    }
+    .recognition-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 16px; border: 1px solid var(--border);
+      border-radius: 10px; background: var(--surf);
+      backdrop-filter: blur(8px); transition: all .25s var(--ease);
+      font-size: .8rem;
+    }
+    .recognition-badge:hover {
+      border-color: var(--border-h); transform: translateY(-2px);
+    }
+    .recognition-badge .rb-title {
+      font-weight: 600; font-size: .82rem;
+    }
+    .recognition-badge .rb-role {
+      color: var(--muted); font-family: var(--mono); font-size: .68rem;
+    }
+
+    /* ══ CONTACT SECTION ══ */
+    .contact-content {
+      max-width: 640px;
+    }
+    .contact-email-line {
+      font-size: .92rem; color: var(--muted); margin-bottom: 32px; line-height: 1.7;
+    }
+    .contact-email-line a {
+      color: var(--primary); text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .contact-email-line a:hover { opacity: .8; }
+    .contact-form { display: flex; flex-direction: column; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label {
+      font-family: var(--mono); font-size: .72rem; color: var(--muted);
+      letter-spacing: .06em; text-transform: uppercase;
+    }
+    .form-group input,
+    .form-group textarea {
+      background: var(--surf); border: 1px solid var(--border);
+      border-radius: 10px; padding: 12px 16px;
+      font-family: var(--body); font-size: .9rem;
+      color: var(--text); transition: border-color .25s, box-shadow .25s;
+      outline: none; resize: vertical;
+      backdrop-filter: blur(8px);
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(56,189,248,0.1);
+    }
+    [data-theme="light"] .form-group input:focus,
+    [data-theme="light"] .form-group textarea:focus {
+      box-shadow: 0 0 0 3px rgba(2,132,199,0.08);
+    }
+    .form-group textarea { min-height: 120px; }
+    .form-row { display: flex; gap: 16px; }
+    .form-row .form-group { flex: 1; }
+    .contact-form .btn { align-self: flex-start; }
+
+    /* ══ FOOTER (redesigned) ══ */
+    .site-footer {
+      padding: 80px 0 32px;
+      border-top: 1px solid var(--border);
       text-align: center;
     }
-    .stub-section .stub-inner {
-      color: var(--muted); font-family: var(--mono); font-size: .8rem;
-      opacity: .5; padding: 40px;
+    .footer-tagline {
+      font-family: var(--heading);
+      font-size: clamp(2rem, 5vw, 3.6rem); font-weight: 800;
+      letter-spacing: -0.04em; margin-bottom: 20px;
+      line-height: 1.1;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .footer-email {
+      font-family: var(--mono); font-size: .88rem;
+      color: var(--muted); margin-bottom: 32px;
+    }
+    .footer-email a {
+      color: var(--primary); text-decoration: underline;
+      text-underline-offset: 3px; transition: opacity .2s;
+    }
+    .footer-email a:hover { opacity: .7; }
+    .footer-socials {
+      display: flex; justify-content: center; gap: 16px; margin-bottom: 36px;
+    }
+    .footer-social-link {
+      width: 44px; height: 44px; border-radius: 50%;
+      border: 1px solid var(--border); background: var(--surf);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--muted); transition: all .25s var(--ease);
+      cursor: none;
+    }
+    .footer-social-link:hover {
+      border-color: var(--primary); color: var(--primary);
+      transform: translateY(-3px);
+      box-shadow: 0 4px 16px rgba(56,189,248,0.12);
+    }
+    .footer-social-link:focus-visible {
+      outline: 2px solid var(--primary); outline-offset: 2px;
+    }
+    .footer-social-link svg { width: 20px; height: 20px; }
+    .footer-copy {
+      font-family: var(--mono); font-size: .7rem;
+      color: var(--muted); opacity: .5;
     }
 
     /* ══ TIMELINE (Experience) ══ */
@@ -669,7 +843,11 @@
       section { padding: 60px 0; }
       .about-grid { grid-template-columns: 1fr; }
       .proj-grid { grid-template-columns: 1fr; }
+      .cert-grid { grid-template-columns: 1fr; }
       .tl-header { flex-direction: column; gap: 2px; }
+      .form-row { flex-direction: column; gap: 16px; }
+      .footer-tagline { font-size: clamp(1.6rem,6vw,2.4rem); }
+      .site-footer { padding: 60px 0 24px; }
     }
     @media (max-width: 480px) {
       .wrap { padding: 0 16px; }
@@ -678,6 +856,8 @@
       .btn { width: 100%; justify-content: center; }
       .proj-tabs { gap: 6px; }
       .proj-tab { padding: 6px 14px; font-size: .74rem; }
+      .recognition-row { flex-direction: column; }
+      .contact-form .btn { width: 100%; }
     }
 
     /* ══ SKIP LINK ══ */
@@ -1012,15 +1192,59 @@
 
   <hr class="section-divider z"/>
 
-  <!-- ═══ CERTIFICATIONS (Phase 2 stub) ═══ -->
+  <!-- ═══ CERTIFICATIONS ═══ -->
   <section id="certifications" class="z" aria-labelledby="certifications-title">
     <div class="wrap">
-      <p class="sec-label reveal">// certifications</p>
+      <p class="sec-label reveal">// credentials</p>
       <h2 class="sec-title reveal" id="certifications-title">What I've Earned.</h2>
-      <div class="stub-section reveal">
-        <div class="stub-inner">
-          <!-- Phase 2 content goes here -->
-          <p>Coming soon.</p>
+      <p class="sec-sub reveal">Courses, certifications, and recognition — investing in depth.</p>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal reveal-delay-1">
+          <div class="cert-card-header">
+            <h4>Java Data Structures &amp; Algorithms + LeetCode Exercises</h4>
+            <span class="cert-status completed">Completed</span>
+          </div>
+          <p class="cert-issuer">Udemy</p>
+        </div>
+
+        <div class="cert-card reveal reveal-delay-2">
+          <div class="cert-card-header">
+            <h4>Generative AI &amp; Cloud Computing</h4>
+            <span class="cert-status completed">Completed</span>
+          </div>
+          <p class="cert-issuer">IBM SkillsBuild × AICTE × CSRBOX</p>
+        </div>
+
+        <div class="cert-card reveal reveal-delay-3">
+          <div class="cert-card-header">
+            <h4>Mathematical Foundations of Machine Learning</h4>
+            <span class="cert-status in-progress">In Progress</span>
+          </div>
+          <p class="cert-issuer">NPTEL</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-card-header">
+            <h4>Complete AI/ML/NLP/Deep Learning Bootcamp</h4>
+            <span class="cert-status in-progress">In Progress</span>
+          </div>
+          <p class="cert-issuer">Udemy (Instructor: Krish Naik)</p>
+        </div>
+      </div>
+
+      <!-- CONFIRM -->
+      <div class="reveal">
+        <p class="recognition-label">Recognition</p>
+        <div class="recognition-row">
+          <div class="recognition-badge">
+            <span class="rb-title">Smart India Hackathon 2026</span>
+            <span class="rb-role">Participant</span>
+          </div>
+          <div class="recognition-badge">
+            <span class="rb-title">Cybersecurity Hackathon (Delhi Police)</span>
+            <span class="rb-role">Participant</span>
+          </div>
         </div>
       </div>
     </div>
@@ -1028,24 +1252,68 @@
 
   <hr class="section-divider z"/>
 
-  <!-- ═══ CONTACT (Phase 2 stub) ═══ -->
+  <!-- ═══ CONTACT ═══ -->
   <section id="contact" class="z" aria-labelledby="contact-title">
     <div class="wrap">
-      <p class="sec-label reveal">// contact</p>
-      <h2 class="sec-title reveal" id="contact-title">Get In Touch.</h2>
-      <div class="stub-section reveal">
-        <div class="stub-inner">
-          <!-- Phase 2 content goes here -->
-          <p>Coming soon.</p>
-        </div>
+      <p class="sec-label reveal">// say hello</p>
+      <h2 class="sec-title reveal" id="contact-title">Let's Connect.</h2>
+      <p class="sec-sub reveal">Open to AI / GenAI internship opportunities and interesting collaborations.</p>
+
+      <div class="contact-content reveal">
+        <p class="contact-email-line">
+          Reach me directly at <a href="mailto:anmolkumargorain06@gmail.com">anmolkumargorain06@gmail.com</a>, or use the form below.
+        </p>
+
+        <form class="contact-form" id="contact-form" aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your name" required autocomplete="name"/>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@example.com" required autocomplete="email"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid magnetic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Message
+          </button>
+        </form>
       </div>
     </div>
   </section>
 
   <!-- ═══ FOOTER ═══ -->
-  <footer class="footer z">
+  <footer class="site-footer z">
     <div class="wrap">
-      <p>Designed &amp; built by Anmol Kumar Gorain</p>
+      <p class="footer-tagline reveal">Let's Build What's Next.</p>
+      <p class="footer-email reveal">
+        <a href="mailto:anmolkumargorain06@gmail.com">anmolkumargorain06@gmail.com</a>
+      </p>
+      <div class="footer-socials reveal">
+        <!-- GitHub -->
+        <a href="https://github.com/Anmol-06" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/anmol-kumar-gorain/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <!-- LeetCode -->
+        <a href="https://leetcode.com/u/Anmol-06/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LeetCode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3L8.5 21"/><path d="M5 10h14"/><path d="M5 14h14"/></svg>
+        </a>
+        <!-- Email -->
+        <a href="mailto:anmolkumargorain06@gmail.com" class="footer-social-link" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">© <span id="copyright-year"></span> Anmol Kumar Gorain.</p>
     </div>
   </footer>
 
@@ -1148,6 +1416,10 @@
       reveals.forEach(function(el) { el.classList.add('visible'); });
     }
 
+    /* ── DYNAMIC COPYRIGHT YEAR ─────────────── */
+    var yearEl = document.getElementById('copyright-year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
     /* ── CUSTOM CURSOR ────────────────────────── */
     const cursor = document.getElementById('cursor');
     const cursorRing = document.getElementById('cursor-ring');
@@ -1210,8 +1482,8 @@
       });
     }
 
-    /* ── CARD 3D TILT + GLOW (about-card & proj-card) ── */
-    const tiltCards = document.querySelectorAll('.about-card, .proj-card');
+    /* ── CARD 3D TILT + GLOW (about-card, proj-card, cert-card) ── */
+    const tiltCards = document.querySelectorAll('.about-card, .proj-card, .cert-card');
     if (!isTouch) {
       tiltCards.forEach(function(card) {
         card.addEventListener('mousemove', function(e) {
@@ -1220,7 +1492,7 @@
           const y = (e.clientY - rect.top) / rect.height;
           const tiltX = (y - 0.5) * -8;
           const tiltY = (x - 0.5) * 8;
-          card.style.transform = 'perspective(600px) rotateX(' + tiltX + 'deg) rotateY(' + tiltY + 'deg) translateY(-5px)';
+          card.style.transform = 'perspective(600px) rotateX(' + tiltX + 'deg) rotateY(' + tiltY + 'deg) translateY(-4px)';
           card.style.setProperty('--card-mx', (x * 100) + '%');
           card.style.setProperty('--card-my', (y * 100) + '%');
         });
@@ -1397,6 +1669,21 @@
     pills.forEach(function(pill, i) {
       pill.style.transitionDelay = (i * 0.02) + 's';
     });
+
+    /* ── CONTACT FORM → MAILTO ──────────────── */
+    var contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        var name = document.getElementById('contact-name').value.trim();
+        var email = document.getElementById('contact-email').value.trim();
+        var message = document.getElementById('contact-message').value.trim();
+        if (!name || !email || !message) return;
+        var subject = encodeURIComponent('Portfolio Inquiry from ' + name);
+        var body = encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message);
+        window.location.href = 'mailto:anmolkumargorain06@gmail.com?subject=' + subject + '&body=' + body;
+      });
+    }
 
   })();
   </script>
