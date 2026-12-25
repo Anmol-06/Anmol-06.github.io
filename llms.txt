@@ -16,7 +16,7 @@
 - [TutorX, adaptive learning platform](https://github.com/Anmol-06/TutorX): React, FastAPI, Gemini API, Docker, AWS Elastic Beanstalk.
 - [Hyperion, real-time voice assistant](https://github.com/Anmol-06/Hyperion): Gemini Live WebSocket, SpeechBrain speaker verification, ONNX wake word, AES-256-CBC dashboard.
 - [Devaster, device master](https://github.com/Anmol-06/Devaster---Device-Master)
-- [Olist delivery performance and review analysis](https://github.com/Anmol-06/Olist-Data-Analysis): pandas analysis of 95,809 delivered orders, reusable OlistAnalyzer class, pytest tests, 14 charts, 18-page PDF report.
+- [Olist delivery performance and review analysis](https://github.com/Anmol-06/Olist-Data-Analysis): pandas analysis of 95,809 delivered orders, reusable OlistAnalyzer class, pytest tests, 14 charts, 16-page PDF report.
 
 ## Contact
 anmolkumargorain06@gmail.com
