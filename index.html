@@ -1,15 +1,37 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en-IN" data-theme="dark">
 <head>
+  <link rel="canonical" href="https://anmol-06.github.io/"/>
+  <meta name="theme-color" content="#0a0a0f"/>
+  <meta property="og:site_name" content="Anmol Kumar Gorain"/>
+  <meta property="og:locale" content="en_IN"/>
+  <meta property="og:image" content="https://anmol-06.github.io/og.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Anmol Kumar Gorain, AI and GenAI application developer"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Anmol Kumar Gorain | AI and GenAI Application Developer"/>
+  <meta name="twitter:description" content="Anmol Kumar Gorain, CSE undergraduate at BIT Sindri (class of 2028), builds GenAI systems: LangGraph pipelines, voice assistants and learning platforms."/>
+  <meta name="twitter:image" content="https://anmol-06.github.io/og.png"/>
+  <link rel="me" href="https://github.com/Anmol-06"/>
+  <link rel="me" href="https://www.linkedin.com/in/anmol-kumar-gorain/"/>
+  <link rel="me" href="https://www.kaggle.com/anmolkumargorain"/>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Person","@id":"https://anmol-06.github.io/#person","name":"Anmol Kumar Gorain","alternateName":"Anmol Gorain","url":"https://anmol-06.github.io/","image":"https://anmol-06.github.io/assets/anmol.jpg","jobTitle":"AI / ML Engineer (internship candidate)","alumniOf":{"@type":"CollegeOrUniversity","name":"Birsa Institute of Technology Sindri"},"address":{"@type":"PostalAddress","addressLocality":"Bokaro Steel City","addressRegion":"Jharkhand","postalCode":"827010","addressCountry":"IN"},"sameAs":["https://github.com/Anmol-06","https://www.linkedin.com/in/anmol-kumar-gorain/","https://www.kaggle.com/anmolkumargorain"],"knowsAbout":["Generative AI","LangGraph","FastAPI","React","TypeScript","Python","PostgreSQL","AWS Elastic Beanstalk","Test automation","pandas","NumPy","Matplotlib","Data analysis","pytest"]},
+    {"@type":"WebSite","@id":"https://anmol-06.github.io/#website","url":"https://anmol-06.github.io/","name":"Anmol Kumar Gorain","inLanguage":"en-IN","author":{"@id":"https://anmol-06.github.io/#person"}}
+  ]}
+  </script>
+
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-  <meta name="description" content="Anmol Kumar Gorain — AI / GenAI Application Developer. CSE undergraduate at BIT Sindri building applied AI and automation systems — from voice assistants to adaptive learning platforms. Skilled in prompt engineering, agentic AI workflows, and full-stack deployment."/>
+  <meta name="description" content="Anmol Kumar Gorain, CSE undergraduate at BIT Sindri (class of 2028), builds GenAI systems: LangGraph pipelines, voice assistants and learning platforms."/>
   <title>Anmol Kumar Gorain | AI / GenAI Application Developer</title>
 
   <!-- Open Graph -->
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="Anmol Kumar Gorain — AI / GenAI Application Developer"/>
-  <meta property="og:description" content="CSE undergraduate at BIT Sindri building applied AI systems — voice assistants, adaptive learning platforms, and automation tools. Open to AI / GenAI internships."/>
+  <meta property="og:description" content="Anmol Kumar Gorain, CSE undergraduate at BIT Sindri (class of 2028), builds GenAI systems: LangGraph pipelines, voice assistants and learning platforms."/>
   <meta property="og:image" content="assets/anmol.jpg"/>
   <meta property="og:url" content="https://anmol-06.github.io/"/>
 
@@ -71,9 +93,11 @@
       color: var(--text);
       line-height: 1.6;
       overflow-x: hidden;
-      cursor: none;
     }
     a { text-decoration: none; color: inherit; }
+    a, button, [role="button"], summary, label[for] { cursor: pointer; }
+    input, textarea, select { cursor: text; }
+    body { cursor: default; }
     img { max-width: 100%; display: block; }
     strong { color: var(--text); font-weight: 600; }
 
@@ -96,7 +120,7 @@
     /* ══ CUSTOM CURSOR ══ */
     #cursor {
       position: fixed; width: 10px; height: 10px;
-      background: var(--primary); border-radius: 50%;
+      background: rgba(56,189,248,0.55); border-radius: 50%;
       pointer-events: none; z-index: 9999;
       transform: translate(-50%,-50%);
       transition: width .25s var(--ease), height .25s var(--ease), opacity .2s;
@@ -160,12 +184,12 @@
     }
     .nav-logo {
       font-family: var(--heading); font-size: 1.15rem; font-weight: 700;
-      letter-spacing: -0.03em; cursor: none;
+      letter-spacing: -0.03em;
     }
     .nav-logo span { color: var(--primary); }
     .nav-links { display: flex; gap: 28px; font-size: .85rem; font-weight: 500; align-items: center; }
     .nav-links a {
-      color: var(--muted); transition: color .25s; cursor: none;
+      color: var(--muted); transition: color .25s;
       position: relative;
     }
     .nav-links a::after {
@@ -183,8 +207,7 @@
     .theme-btn {
       background: var(--surf); border: 1px solid var(--border);
       width: 38px; height: 38px; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      cursor: none; color: var(--text); transition: all .25s;
+      display: flex; align-items: center; justify-content: center; color: var(--text); transition: all .25s;
       font-size: 1.05rem;
     }
     .theme-btn:hover { background: var(--surf-h); border-color: var(--primary); }
@@ -194,8 +217,7 @@
 
     /* Hamburger for mobile */
     .hamburger {
-      display: none; background: none; border: none;
-      cursor: none; padding: 4px; color: var(--text);
+      display: none; background: none; border: none; padding: 4px; color: var(--text);
     }
     .hamburger svg { width: 24px; height: 24px; }
 
@@ -212,7 +234,7 @@
     .mobile-nav.open { transform: translateY(0); opacity: 1; }
     .mobile-nav a {
       color: var(--muted); font-size: .95rem; font-weight: 500;
-      padding: 8px 0; transition: color .2s; cursor: none;
+      padding: 8px 0; transition: color .2s;
     }
     .mobile-nav a:hover { color: var(--text); }
 
@@ -333,7 +355,7 @@
       display: inline-flex; align-items: center; gap: 8px;
       padding: 12px 28px; border-radius: 10px;
       font-family: var(--body); font-weight: 600; font-size: .88rem;
-      transition: all .25s var(--ease); cursor: none; border: none;
+      transition: all .25s var(--ease); border: none;
       position: relative; overflow: hidden;
     }
     .btn::after {
@@ -420,7 +442,7 @@
     .pill {
       padding: 5px 15px; border: 1px solid var(--border); border-radius: 6px;
       font-family: var(--mono); font-size: .73rem; color: var(--muted);
-      background: var(--surf); backdrop-filter: blur(6px); cursor: none;
+      background: var(--surf); backdrop-filter: blur(6px);
       transition: all .25s var(--ease);
     }
     .pill:hover {
@@ -590,7 +612,6 @@
       border: 1px solid var(--border); background: var(--surf);
       display: flex; align-items: center; justify-content: center;
       color: var(--muted); transition: all .25s var(--ease);
-      cursor: none;
     }
     .footer-social-link:hover {
       border-color: var(--primary); color: var(--primary);
@@ -671,8 +692,7 @@
     .proj-tab {
       padding: 8px 18px; border-radius: 30px;
       border: 1px solid var(--border); background: var(--surf);
-      color: var(--muted); font-size: .8rem; font-family: var(--mono);
-      cursor: none; transition: all .25s var(--ease);
+      color: var(--muted); font-size: .8rem; font-family: var(--mono); transition: all .25s var(--ease);
       backdrop-filter: blur(6px);
     }
     .proj-tab:hover { border-color: var(--text); color: var(--text); }
@@ -695,8 +715,7 @@
     .proj-card {
       background: var(--surf); border: 1px solid var(--border);
       border-radius: 16px; padding: 28px;
-      display: flex; flex-direction: column; height: 100%;
-      cursor: none; transition: transform .2s var(--ease), box-shadow .35s, border-color .25s;
+      display: flex; flex-direction: column; height: 100%; transition: transform .2s var(--ease), box-shadow .35s, border-color .25s;
       position: relative; overflow: hidden;
       backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
       transform-style: preserve-3d;
@@ -736,8 +755,7 @@
       font-family: var(--mono); font-size: .68rem;
       color: var(--muted); padding: 4px 10px;
       border: 1px solid var(--border); border-radius: 6px;
-      background: var(--surf); transition: all .25s var(--ease);
-      cursor: none; text-decoration: none;
+      background: var(--surf); transition: all .25s var(--ease); text-decoration: none;
     }
     .proj-card-link svg {
       width: 13px; height: 13px; flex-shrink: 0;
@@ -925,8 +943,8 @@
 
   <!-- ═══ HERO ═══ -->
   <header class="hero z wrap" id="hero">
-    <div class="hero-entrance hero-availability" aria-label="Currently open to AI / GenAI internships">
-      open to AI / GenAI internships
+    <div class="hero-entrance hero-availability" aria-label="Open to AI and ML internships, available from March 2027">
+      open to AI / ML internships · available from March 2027
     </div>
 
     <div class="hero-entrance hero-avatar-wrap" id="avatar-container">
@@ -942,17 +960,19 @@
     </h2>
 
     <p class="hero-entrance hero-sub">
-      Computer Science undergraduate at BIT Sindri, building applied AI and
-      automation systems — from voice assistants to adaptive learning
-      platforms. Skilled in prompt engineering and agentic AI workflows,
-      and currently deepening my machine learning fundamentals. Looking for
-      an AI / GenAI application development internship.
+      Computer Science undergraduate at BIT Sindri, building applied AI systems
+      and the data analysis behind them — LangGraph agent pipelines, FastAPI
+      services, and a 95,809-order delivery study in pandas. Looking for an
+      AI / ML engineering internship for 2027.
     </p>
 
     <div class="hero-entrance hero-btns">
       <a href="assets/Anmol_Kumar_Gorain_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-solid magnetic" aria-label="Download resume (opens in new tab)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         Resume
+      </a>
+      <a href="assets/Anmol_Kumar_Gorain_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic" aria-label="Open CV (PDF, 3 pages)">
+        CV
       </a>
       <a href="#projects" class="btn btn-ghost magnetic">
         See My Work ↓
@@ -1115,10 +1135,32 @@
         <button class="proj-tab" data-filter="ai" role="tab" aria-selected="false">AI &amp; Voice</button>
         <button class="proj-tab" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack Apps</button>
         <button class="proj-tab" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Automation</button>
+        <button class="proj-tab" data-filter="data" role="tab" aria-selected="false">Data &amp; ML</button>
       </div>
 
       <!-- Card Grid -->
       <div class="proj-grid">
+
+        <!-- Card 0: AICMS -->
+        <div class="proj-card" data-category="ai">
+          <div class="proj-card-inner">
+            <div class="proj-card-header">
+              <svg class="proj-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2h6v4H9z"/><path d="M5 10a7 7 0 0 1 14 0v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M9 14h6"/></svg>
+              <div class="proj-card-links">
+                <a href="https://github.com/Anmol-06/AICMS-Complain-Management-System" target="_blank" rel="noopener noreferrer" class="proj-card-link" aria-label="AICMS GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  Repo
+                </a>
+              </div>
+            </div>
+            <h3>AICMS — AI Pharmaceutical Complaint Management</h3>
+            <p>Complaint intake and triage for a GMP quality system. A 4-node LangGraph pipeline reads free text or PDF, DOCX, TXT and EML documents and proposes the 13 standard fields; AI edits stay advisory behind an allowlist and write isolation until a human signs off, in line with FDA 21 CFR Part 11.</p>
+            <div class="proj-card-tags">
+              <span>React 19</span><span>TypeScript</span><span>FastAPI</span><span>LangGraph</span><span>Groq LPU</span><span>PostgreSQL</span>
+            </div>
+            <p class="proj-card-note">35 automated tests at 100% coverage. Human-in-the-loop by design: the model never writes directly to the database.</p>
+          </div>
+        </div>
 
         <!-- Card 1: Hyperion -->
         <div class="proj-card" data-category="ai">
@@ -1151,10 +1193,6 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
                   Repo
                 </a>
-                <a href="http://tutorx-env.eba-ckfskryp.ap-south-1.elasticbeanstalk.com/" target="_blank" rel="noopener noreferrer" class="proj-card-link" aria-label="TutorX live demo">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                  Live
-                </a>
               </div>
             </div>
             <h3>TutorX — AI-Powered Adaptive Learning Platform</h3>
@@ -1186,6 +1224,31 @@
           </div>
         </div>
 
+        <!-- Card 4: Olist -->
+        <div class="proj-card" data-category="data">
+          <div class="proj-card-inner">
+            <div class="proj-card-header">
+              <svg class="proj-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 4-6"/></svg>
+              <div class="proj-card-links">
+                <a href="https://github.com/Anmol-06/Olist-Data-Analysis" target="_blank" rel="noopener noreferrer" class="proj-card-link" aria-label="Olist analysis GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  Repo
+                </a>
+                <a href="https://github.com/Anmol-06/Olist-Data-Analysis/blob/main/reports/Olist_Delivery_and_Review_Analysis_Report.pdf" target="_blank" rel="noopener noreferrer" class="proj-card-link" aria-label="Olist analysis PDF report">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                  Report
+                </a>
+              </div>
+            </div>
+            <h3>Olist — Delivery Performance &amp; Review Analysis</h3>
+            <p>Why do review scores swing on a 100k-order marketplace? Across 95,809 delivered orders, 54.1% of late deliveries drew a negative review against 9.2% when on time, and the damage cliff starts at 4 days late. Late rate tracks review score across states at r = -0.88; categories at r = -0.11.</p>
+            <div class="proj-card-tags">
+              <span>Python</span><span>pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>pytest</span>
+            </div>
+            <p class="proj-card-note">Reusable OlistAnalyzer class, pytest suite, metrics.json, 14 charts and an 18-page PDF report.</p>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -1205,7 +1268,7 @@
             <h4>Java Data Structures &amp; Algorithms + LeetCode Exercises</h4>
             <span class="cert-status completed">Completed</span>
           </div>
-          <p class="cert-issuer">Udemy</p>
+          <p class="cert-issuer">Udemy · Jun 2026</p>
         </div>
 
         <div class="cert-card reveal reveal-delay-2">
@@ -1213,15 +1276,15 @@
             <h4>Generative AI &amp; Cloud Computing</h4>
             <span class="cert-status completed">Completed</span>
           </div>
-          <p class="cert-issuer">IBM SkillsBuild × AICTE × CSRBOX</p>
+          <p class="cert-issuer">IBM SkillsBuild × AICTE × CSRBOX · Jun 2026</p>
         </div>
 
         <div class="cert-card reveal reveal-delay-3">
           <div class="cert-card-header">
-            <h4>Mathematical Foundations of Machine Learning</h4>
-            <span class="cert-status in-progress">In Progress</span>
+            <h4>Mathematical Foundations for Machine Learning</h4>
+            <span class="cert-status completed">Completed</span>
           </div>
-          <p class="cert-issuer">NPTEL</p>
+          <p class="cert-issuer">NPTEL · 12-week course · Oct 2026 · 58%</p>
         </div>
 
         <div class="cert-card reveal">
@@ -1244,6 +1307,10 @@
           <div class="recognition-badge">
             <span class="rb-title">Cybersecurity Hackathon (Delhi Police)</span>
             <span class="rb-role">Participant</span>
+          </div>
+          <div class="recognition-badge">
+            <span class="rb-title">Aditya Birla Group — Campus Round</span>
+            <span class="rb-role">Participant · Sep 2026</span>
           </div>
         </div>
       </div>
@@ -1307,6 +1374,10 @@
         <!-- LeetCode -->
         <a href="https://leetcode.com/u/Anmol-06/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LeetCode">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3L8.5 21"/><path d="M5 10h14"/><path d="M5 14h14"/></svg>
+        </a>
+        <!-- Kaggle -->
+        <a href="https://www.kaggle.com/anmolkumargorain" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Kaggle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"/><path d="M9 15L20 4"/><path d="M12 12l8 8"/></svg>
         </a>
         <!-- Email -->
         <a href="mailto:anmolkumargorain06@gmail.com" class="footer-social-link" aria-label="Email">
@@ -1428,7 +1499,7 @@
     let cursorX = -100, cursorY = -100;
     let ringX = -100, ringY = -100;
     let fieldX = -100, fieldY = -100;
-    const isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+    const isTouch = window.matchMedia('(hover: none) and (pointer: coarse)').matches;
 
     if (!isTouch) {
       document.addEventListener('mousemove', function(e) {

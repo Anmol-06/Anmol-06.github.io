@@ -1,0 +1,22 @@
+# Anmol Kumar Gorain
+
+> B.Tech Computer Science and Engineering undergraduate at Birsa Institute of Technology Sindri (BIT Sindri), Dhanbad, India, class of 2028. Builds applied generative AI systems: LangGraph agent pipelines, FastAPI backends, React and TypeScript interfaces, PostgreSQL storage, Docker and AWS Elastic Beanstalk deployment. Seeking AI and ML engineering internships.
+
+## Pages
+- [Home](https://anmol-06.github.io/): portfolio, projects, experience, certifications, contact.
+- [Resume (PDF, 1 page)](https://anmol-06.github.io/assets/Anmol_Kumar_Gorain_Resume.pdf)
+
+## Profiles
+- [GitHub](https://github.com/Anmol-06)
+- [LinkedIn](https://www.linkedin.com/in/anmol-kumar-gorain/)
+- [Kaggle](https://www.kaggle.com/anmolkumargorain)
+
+## Projects
+- [AICMS, AI pharmaceutical complaint management system](https://github.com/Anmol-06/AICMS-Complain-Management-System): LangGraph 4-node pipeline, FastAPI, React 19, PostgreSQL, 35 tests.
+- [TutorX, adaptive learning platform](https://github.com/Anmol-06/TutorX): React, FastAPI, Gemini API, Docker, AWS Elastic Beanstalk.
+- [Hyperion, real-time voice assistant](https://github.com/Anmol-06/Hyperion): Gemini Live WebSocket, SpeechBrain speaker verification, ONNX wake word, AES-256-CBC dashboard.
+- [Devaster, device master](https://github.com/Anmol-06/Devaster---Device-Master)
+- [Olist delivery performance and review analysis](https://github.com/Anmol-06/Olist-Data-Analysis): pandas analysis of 95,809 delivered orders, reusable OlistAnalyzer class, pytest tests, 14 charts, 18-page PDF report.
+
+## Contact
+anmolkumargorain06@gmail.com
